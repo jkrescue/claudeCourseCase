@@ -1,0 +1,23 @@
+{
+  "name": "case1-todo-list",
+  "version": "1.0.0",
+  "description": "炫酷的 Todo List Web App，使用原生 HTML/CSS/JS 开发，支持 Playwright 自动化测试",
+  "main": "src/index.html",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "http-server src -p 8080",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:debug": "playwright test --debug"
+  },
+  "keywords": ["todo", "playwright", "automation", "testing"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "http-server": "^14.1.1"
+  }
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List - 任务管理</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="gradient-sphere sphere-1"></div>
+        <div class="gradient-sphere sphere-2"></div>
+        <div class="gradient-sphere sphere-3"></div>
+    </div>
+
+    <main class="container">
+        <div class="todo-app">
+            <header class="todo-header">
+                <h1 class="todo-title">Todo List</h1>
+                <p class="todo-subtitle">高效管理你的每一天</p>
+            </header>
+
+            <div class="input-section">
+                <div class="input-wrapper">
+                    <input
+                        type="text"
+                        id="todo-input"
+                        class="todo-input"
+                        placeholder="添加新任务..."
+                        autocomplete="off"
+                    >
+                    <button id="add-btn" class="add-btn" aria-label="添加任务">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="active">进行中</button>
+                <button class="filter-btn" data-filter="completed">已完成</button>
+            </div>
+
+            <div class="todo-list-container">
+                <ul id="todo-list" class="todo-list"></ul>
+                <div id="empty-state" class="empty-state">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M9 11l3 3L22 4"></path>
+                        <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"></path>
+                    </svg>
+                    <p>没有任务，开始添加吧！</p>
+                </div>
+            </div>
+
+            <footer class="todo-footer">
+                <span id="task-count" class="task-count">0 个任务</span>
+                <button id="clear-completed" class="clear-completed" style="display: none;">
+                    清除已完成
+                </button>
+            </footer>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
